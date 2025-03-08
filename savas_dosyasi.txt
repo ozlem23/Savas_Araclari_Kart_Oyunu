@@ -1,0 +1,558 @@
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 7
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 12
+Bilgisayar Kartları: 12
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 20
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 2
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 70
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------

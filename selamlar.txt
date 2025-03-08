@@ -1,0 +1,530 @@
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 5
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 4
+-----------------------------
+Tur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 70
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Ucak    
+Ucak    
+Obus    
+Ucak    
+Ucak    
+FirkateynTur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Ucak    
+Ucak    
+Obus    
+Ucak    
+Ucak    
+FirkateynTur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Ucak    
+Ucak    
+FirkateynTur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Ucak    
+Ucak    
+FirkateynTur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+FirkateynTur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Ucak    
+Ucak    
+Obus    
+Obus    
+Ucak    
+UcakTur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Ucak    
+Ucak    
+Obus    
+Obus    
+Ucak    
+UcakTur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+    
+Obus    
+Obus    
+Ucak    
+UcakTur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Obus    
+Ucak    
+UcakTur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+Firkateyn    
+Obus    
+Obus    
+ObusTur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+Firkateyn    
+Obus    
+Obus    
+ObusTur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 5
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+Obus    
+Obus    
+ObusTur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 4
+-----------------------------
+    
+Firkateyn    
+Obus    
+Obus    
+ObusTur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Firkateyn    
+Obus    
+Ucak    
+Firkateyn    
+Ucak    
+FirkateynTur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+-----------------------------
+    
+Firkateyn    
+Obus    
+Ucak    
+Firkateyn    
+Ucak    
+FirkateynTur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+Ucak    
+FirkateynTur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Firkateyn    
+Ucak    
+FirkateynTur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+-----------------------------
+    
+Firkateyn    
+Firkateyn    
+UcakTur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Firkateyn    
+Firkateyn    
+Firkateyn    
+Ucak    
+Obus    
+Ucak-----------------------------
+Tur: 2
+Oyuncu Skoru: 30
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Firkateyn    
+Firkateyn    
+Firkateyn    
+Ucak    
+Obus    
+Ucak-----------------------------
+Tur: 3
+Oyuncu Skoru: 30
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 3
+    
+Ucak    
+Obus    
+Ucak-----------------------------
+Tur: 4
+Oyuncu Skoru: 30
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Ucak    
+Obus    
+Ucak-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Ucak    
+Ucak    
+Firkateyn    
+Ucak    
+Firkateyn-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Ucak    
+Ucak    
+Firkateyn    
+Ucak    
+Firkateyn-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Firkateyn    
+Ucak    
+Firkateyn-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Firkateyn    
+Ucak    
+Firkateyn-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Ucak    
+Firkateyn    
+Ucak    
+Ucak    
+Firkateyn    
+Obus-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Ucak    
+Firkateyn    
+Ucak    
+Ucak    
+Firkateyn    
+Obus-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 4
+    
+Firkateyn    
+Ucak    
+Firkateyn    
+Obus-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 3
+    
+Ucak    
+Firkateyn    
+Obus-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Obus    
+Firkateyn    
+Obus    
+Firkateyn    
+Ucak-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Obus    
+Firkateyn    
+Obus    
+Firkateyn    
+Ucak-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 4
+Bilgisayar Kartları: 5
+    
+Obus    
+Firkateyn    
+Obus    
+Firkateyn    
+Ucak-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Obus    
+Firkateyn    
+Ucak-----------------------------
+Tur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Obus    
+Firkateyn    
+Ucak-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Ucak    
+Obus    
+Firkateyn    
+Ucak    
+Obus    
+Obus-----------------------------
+Tur: 2
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Ucak    
+Obus    
+Firkateyn    
+Ucak    
+Obus    
+Obus-----------------------------
+Tur: 3
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 30
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 4
+    
+Firkateyn    
+Ucak    
+Obus    
+Obus-----------------------------
+Tur: 4
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 40
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Ucak    
+Obus    
+Obus-----------------------------
+Tur: 5
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 60
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Obus    
+Obus    
+Ucak-----------------------------
+Tur: 1
+Oyuncu Skoru: 0
+Bilgisayar Skoru: 0
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Firkateyn    
+Ucak    
+Obus    
+Obus    
+Firkateyn-----------------------------
+Tur: 2
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 10
+Oyuncu Kartları: 6
+Bilgisayar Kartları: 6
+    
+Obus    
+Firkateyn    
+Ucak    
+Obus    
+Obus    
+Firkateyn-----------------------------
+Tur: 3
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 20
+Oyuncu Kartları: 5
+Bilgisayar Kartları: 5
+    
+Obus    
+Firkateyn    
+Obus    
+Obus    
+Firkateyn-----------------------------
+Tur: 4
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 50
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Obus    
+Obus    
+Firkateyn-----------------------------
+Tur: 5
+Oyuncu Skoru: 10
+Bilgisayar Skoru: 70
+Oyuncu Kartları: 3
+Bilgisayar Kartları: 3
+    
+Obus    
+Obus    
+Firkateyn-----------------------------
